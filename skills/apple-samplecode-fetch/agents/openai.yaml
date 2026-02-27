@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Sample Code Fetch"
+  short_description: "Find and download Apple sample projects"
+  default_prompt: "Find the best matching Apple sample code project for this feature request, extract its official ZIP URL from Apple DocC JSON, and download/unpack it into .apple_code_samples/<sample-slug>/."
